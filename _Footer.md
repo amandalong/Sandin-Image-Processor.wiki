@@ -25,20 +25,20 @@ Another primitive processing step is the function generator which I will transfe
 
 # Function Generator (1:59)
 
- Value Scambler (2:24)
+# Value Scambler (2:24)
 
 The value scrambler which is this module here I’m patching in here and out here, I’ll turn to that process. What that does is divide the value region up into 8 separate value regions and I have independent control out of each one of those value regions. I'm going down now and adjusting them from white to black or playing with them from white to black. This module like other modules, the knobs also can be done by control voltage, which allows for more complex interaction. There are several other modules which I’m going to skip over very quickly. 
 
- Adder Multiplier (2:51)
+# Adder Multiplier (2:51)
 
 One of which is the adder multiplier and this allows for very simple combinations of images for instance I can use it, for instance, to fade from one image to another, but because these are also voltage controllable I can have that function performed by control voltage, which presently is being generated up here by an oscillator. I can vary the frequency with that kind of thing happens. 
 
- Adder Multiplier (3:09)
+# Adder Multiplier (3:09)
  
 I also can generate standard special-effects as I called them like this is for instance a key and they all can be generated with this adder multiplier, which is kind of a ubiquitous utility module allows combining signals in both simple and complex ways. 
 
 Turn your sets to color now. 
- Color Encoder EVL edit (3:26)
+# Color Encoder EVL edit (3:26)
 
 More snapshots, more or less what I've been up to with the color IP. Since the color IP was finished, if it's finished, since it was finished, since the color module was finished at the end of summer, they're mostly little snapshots so kind of extractions of experiments. I haven't gotten yet done heading excuse or wanted to put together a complete entity” (0:00-3:53 min).
 
